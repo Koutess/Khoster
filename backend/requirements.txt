@@ -1,0 +1,40 @@
+
+# ==========================================
+# KHOSTER - BACKEND DEPENDENCIES
+# Python 3.12+
+# ==========================================
+
+# Web API
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.32,<1.0
+
+# Configuration and validation
+pydantic>=2.10,<3.0
+pydantic-settings>=2.7,<3.0
+python-dotenv>=1.0,<2.0
+email-validator>=2.2,<3.0
+
+# PostgreSQL and database migrations
+SQLAlchemy>=2.0,<3.0
+psycopg[binary]>=3.2,<4.0
+alembic>=1.14,<2.0
+
+# Authentication and security
+PyJWT[crypto]>=2.10,<3.0
+pwdlib[argon2]>=0.2,<1.0
+cryptography>=44,<50
+slowapi>=0.1.9,<1.0
+
+# File uploads and object storage
+python-multipart>=0.0.20,<1.0
+boto3>=1.36,<2.0
+Pillow>=11,<14
+
+# External API and email integrations
+httpx>=0.28,<1.0
+
+# Background job retries
+tenacity>=9,<10
+
+# Structured application logging
+structlog>=24.4,<27
